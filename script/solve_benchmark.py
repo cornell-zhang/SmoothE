@@ -78,5 +78,4 @@ def launch(path, method, hp=None):
 if __name__ == "__main__":
     args = get_args()
     hp = get_hp(args.path)
-    hp = {'assumption': 'hybrid', 'sample_freq': 1, 'patience': 40}
     launch(args.path, args.method, hp)

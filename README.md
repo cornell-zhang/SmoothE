@@ -31,7 +31,7 @@ To achieve optimal performance, high-end GPU hardware is required.
 We recommend using Conda to manage dependencies.
 1. Clone the repository:
 ```
-git clone https://github.com/your-username/smoothe.git
+git clone https://github.com/cornell-zhang/smoothe.git
 cd smoothe
 ```
 2. Create and activate the environment:
