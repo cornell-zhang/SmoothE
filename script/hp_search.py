@@ -86,6 +86,7 @@ def hp_search(file):
                 }
                 best_loss = min_loss
                 best_time = time
+    return best_hp
     print(f'Best hyperparameters: {best_hp}, loss: {best_loss}')
 
 
